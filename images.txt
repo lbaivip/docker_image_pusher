@@ -1,5 +1,5 @@
 node:24
-node:24.22
+node:24.23
 node:24-slim
 redis:latest
 redis:8.10
