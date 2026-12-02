@@ -15,6 +15,7 @@ ubuntu:22.04
 bitnamilegacy/etcd:3.6.4
 chromadb/chroma:latest
 apache/rocketmq:5.4.0
+golang:1.27
 golang:1.24.4-alpine
 alpine:latest
 oceanbase/oceanbase-ce:latest
