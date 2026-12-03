@@ -2,15 +2,12 @@ debian:trixie-slim
 node:24
 node:24.23
 node:24-slim
-redis:latest
 redis:8.12
 redis:7.4
 postgres:18.7
 postgres:17.11
 nginx:1.31
-nginx:1.30
 rabbitmq:4.4-management
-apache/apisix:latest
 apache/apisix:3.16.0-debian
 ubuntu:22.04
 bitnamilegacy/etcd:3.6.4
