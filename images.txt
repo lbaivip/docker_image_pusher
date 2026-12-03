@@ -3,7 +3,7 @@ node:24
 node:24.23
 node:24-slim
 redis:latest
-redis:8.10
+redis:8.12
 redis:7.4
 postgres:18.7
 postgres:17.11
