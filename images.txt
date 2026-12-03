@@ -9,7 +9,7 @@ postgres:18.7
 postgres:17.11
 nginx:1.31
 nginx:1.30
-rabbitmq:4.0-management
+rabbitmq:4.4-management
 apache/apisix:latest
 apache/apisix:3.16.0-debian
 ubuntu:22.04
